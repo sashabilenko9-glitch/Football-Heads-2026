@@ -5,6 +5,13 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [1.0.1](https://github.com/sashabilenko9-glitch/Football-Heads-2026/compare/v1.0.0...v1.0.1) (2026-12-19)
+
+
+### Bug Fixes
+
+* **game:** stop the game loop when the panel is removed ([73c3a98](https://github.com/sashabilenko9-glitch/Football-Heads-2026/commit/73c3a98c74f3677d64e4661631a042429ba99d08)), closes [#1](https://github.com/sashabilenko9-glitch/Football-Heads-2026/issues/1)
+
 ## [Unreleased]
 
 Engineering-foundations work from ROADMAP.md's v1.1 milestone. No player-visible gameplay
