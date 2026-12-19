@@ -221,6 +221,21 @@ public final class GamePanel extends JPanel implements ActionListener, MouseList
   }
 
   /**
+   * Stoppt den Game-Loop, sobald das Panel entfernt wird (z.&nbsp;B. beim Wechsel ins Hauptmenü),
+   * damit verlassene Spiele nicht im Hintergrund weiterlaufen.
+   */
+  @Override
+  public void removeNotify() {
+    gameTimer.stop();
+    super.removeNotify();
+  }
+
+  /** Für Tests: {@code true}, solange der Game-Loop-Timer läuft. */
+  boolean isGameLoopRunning() {
+    return gameTimer.isRunning();
+  }
+
+  /**
    * Erstellt das Spielpanel, richtet Eingabe ein und startet den Game-Loop.
    *
    * @param frame übergeordnetes Fenster

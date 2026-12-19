@@ -34,6 +34,8 @@ changes other than the new language toggle.
 - Project layout moved to the Gradle-standard `src/main/java`/`src/test/java`.
 
 ### Fixed
+- Leaving a match for the main menu now stops its game loop; abandoned matches
+  no longer keep running in the background.
 - Removed dead code (unused `Field` constants, unused `Player.headImage`).
 - Missing `serialVersionUID` on Swing components; non-serializable fields
   marked `transient`.
